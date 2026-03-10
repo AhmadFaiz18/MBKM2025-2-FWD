@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variabel</title>
+</head>
+<body>
+    <script>
+        var kalimat="Belajar Javascript";
+        alert(kalimat);
+        document.write(kalimat);//Output di body
+        console.log(kalimat);//Output di console
+
+        document.write("<br>"); //Pindah baris  
+
+        let kalimatku="Belajar Javascript dengan mudah";
+        alert(kalimatku);
+        document.write(kalimatku);//Output di body
+        console.log(kalimatku);//Output di console
+
+        document.write("<hr>"); //Garis horizontal
+
+        let nama="Ahmad Faiz";
+        let pekerjaan="Mahasiswa";
+        let umur=20; //Tipe data integer 
+        let berat =53.5; //Tipe data float
+        let kursus="NFA";
+        let alamat="Jl. Merdeka No. 123";
+        
+        document.write("Nama saya: " + nama + "<br> sebagai: " + pekerjaan + "<br> Saya berumur: " + umur+ " tahun" +  "<br> Dengan Berat Badan: " + berat + "kg");
+        document.write("<br>"); //Pindah baris
+        document.write("Saya kursus di " + kursus)
+        document.write("<br>"); //Pindah baris
+        document.write("Lokasi tempat di " + alamat);
+
+        document.write("<hr>"); //Garis horizontal
+
+        var produk="Laptop";
+        let stok=10;
+        const harga = 5000000; //Konstanta tidak bisa diubah nilainya 
+        
+        document.write(
+            "Nama Produk: " + produk + 
+            "<br> Stok Produk: " + stok +
+            "<br> Harga produk : Rp." + harga 
+        );
+
+        document.write("<hr>"); //Garis horizontal
+        //deklarasi & inisialisasi variabel konstanta
+        let jari2 = 15;
+        const PHI = 3.14;
+
+        //Hitung kelililing dan luas lingkaran
+        let keliling = 2 * PHI * jari2; //Rumus keliling lingkaran
+        let luas = PHI * jari2 * jari2; //Rumus luas lingkaran
+
+        document.write(
+            "Diketahui Jari-jari lingkaran: " + jari2 + " cm" + 
+            "<br> Keliling lingkaran: " + keliling + " cm" +
+            "<br> Luas lingkaran: " + luas + " cm"
+
+        );
+
+        
+
+    </script>
+</body>
+</html>
