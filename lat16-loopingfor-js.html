@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Looping For</title>
+</head>
+<body>
+    <script>
+        let x ;
+        for(x=1; x<=100; x++)
+        document.write("<br>Saya sedang belajar Javascript" + x);
+
+        let y ;
+        for(y=10; y>=1; y--)
+        document.write("<br>Perulangan ke " + y);
+
+        //while loop
+        let b=0;
+        while(b<10){
+            document.write(b + "<br>");
+            b++;    
+        }
+    </script>
+    <script>
+        let no; 
+        for (no=1; no<=10; no++){
+            if(no == 20) continue; //lanjut looping tetapi skip angkanya
+            if(no == 30) break; //benar2 keluar dari looping
+            document.write("<br> No. "+ no);
+        }
+        let angka; 
+        for (angka=100; angka>=1; angka--){
+            if(angka == 20) continue; //lanjut looping tetapi skip angkanya
+            if(angka == 30) break; //benar2 keluar dari looping
+            document.write("<br> No. "+ angka);
+        }
+    </script>
+    <hr>
+    <script>
+        let nilai;
+        for(nilai=1; nilai<=30; nilai++){
+            if(nilai % 2 == 0){
+                document.write("<br> Bilangan Genap " + nilai);
+            }
+        }
+    </script>
+    <hr>
+    <script>
+        //radio button
+        let r;
+        for (r=10;r>=1;r--){
+            document.write("<br><input type='radio' name='jumlah' value=''> Perulangan ke " + r);
+        }
+    </script>
+</body>
+</html>

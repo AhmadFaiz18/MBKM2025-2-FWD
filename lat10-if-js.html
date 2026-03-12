@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let pelanggan = "Ahmad Faiz";
+        let totalbelanja = prompt ("Masukkan total belanja Anda")
+        // let totalbelanja = 150000;
+        let keterangan = "";
+
+        //Struktur kendala if
+        if(totalbelanja > 100000){
+            keterangan = "Selamat " + pelanggan + " , anda mendapatkan hadiah"
+        }
+        else{
+            keterangan="Terimakasih " + pelanggan +" , sudah berbelanja"
+        }
+        //cek data
+        document.write(keterangan);
+    </script>
+</body>
+</html>

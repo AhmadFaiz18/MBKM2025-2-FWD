@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Switch case</title>
+</head>
+<body>
+    <script>
+        //switch case : sebagai pengecekan sebuah nilai
+        //break : untuk menghentikan pengecekan
+        //case/else : untuk menentukan nilai yang akan dicek
+        //default/else
+
+        // let ukuran = "MEDIUM" ; // Nilai input berupa size pakaian
+        let ukuran = prompt("Masukkan Ukuran Pakaian (S, M, L)"); // Nilai input berupa size pakaian   
+        switch (ukuran){
+            case "S" :
+                document.write("Ukuran kecil");
+                break;
+            case "M" :
+                document.write("Ukuran sedang");
+                break;
+            case "L" :
+                document.write("Ukuran besar");
+                break;
+            default :
+                document.write("Ukuran tidak tersedia");
+        }
+    </script> 
+    <hr> 
+    <script>
+        switch (new Date().getDay()){
+            case 0 :
+                document.write("Hari ini hari Minggu");
+                break;
+            case 1 :
+                document.write("Hari ini hari Senin");
+                break;
+            case 2 :
+                document.write("Hari ini hari Selasa");
+                break;
+            case 3 :
+                document.write("Hari ini hari Rabu");
+                break;
+            case 4 :
+                document.write("Hari ini hari Kamis");
+                break;
+            case 5 :
+                document.write("Hari ini hari Jumat");
+                break;
+            case 6 :
+                document.write("Hari ini hari Sabtu");
+                break;
+        }
+    </script>
+</body>
+</html>

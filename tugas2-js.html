@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 2 Javascript</title>
+</head>
+<body>
+    <script>
+        let pegawai = "Ahmad Faiz";
+        let umur = 20;
+        let jabatan = "Manager";
+        let Status = "Menikah";
+
+        let gapok ="";
+        if (jabatan == "Manager"){
+            gapok = 15000000;
+        }
+        else if (jabatan == "Asisten Manager"){
+            gapok = 10000000;
+        }
+        else if (jabatan == "Staff"){
+            gapok = 5000000;
+        }
+        else{
+            gapok = 3000000;
+        }
+
+        //tunjangan jabatan
+        let tunjanganjabatan = 0.15 * gapok;
+
+        //bpjs
+        let bpjs = 0.10 * gapok;
+
+        //tunjangan keluarga (ternary);
+        let tunjangankeluarga = (Status == "Menikah")? 0.10 * gapok : 0;
+
+        //Total gaji
+        let totalgaji = gapok + tunjanganjabatan + tunjangankeluarga - bpjs;
+
+        //print 
+        document.write("<h2>Data Pegawai</h2>");
+        document.write("<table border='1' cellpadding='10' cellspacing='0'>");
+
+        //thead
+        document.write("<thead>");
+        document.write("<tr>");
+        document.write("<th>Nama</th>");
+        document.write("<th>Umur</th>");
+        document.write("<th>Jabatan</th>");
+        document.write("<th>Status</th>");
+        document.write("<th>Gaji Pokok</th>");
+        document.write("<th>Tunjangan Jabatan</th>");
+        document.write("<th>Tunjangan Keluarga</th>");
+        document.write("<th>BPJS</th>");
+        document.write("</tr>");
+        document.write("</thead>");
+
+        //tbody
+        document.write("<tbody>");
+        document.write("<tr>");
+        document.write("<td>" + pegawai + "</td>");
+        document.write("<td>" + umur + "</td>");
+        document.write("<td>" + jabatan + "</td>");
+        document.write("<td>" + Status + "</td>");
+        document.write("<td>Rp. " + gapok + "</td>");
+        document.write("<td>Rp. " + tunjanganjabatan + "</td>");
+        document.write("<td>Rp. " + tunjangankeluarga + "</td>");
+        document.write("<td>Rp. " + bpjs + "</td>");
+        document.write("</tr>");
+        document.write("</tbody>");
+
+        //tfoot
+        document.write("<tfoot>");
+        document.write("<tr>");
+        document.write("<td colspan='7' align='center'><strong>Total Gaji</strong></td>");
+        document.write("<td><strong>Rp. " + totalgaji + "</strong></td>");
+        document.write("</tr>");
+        document.write("</tfoot>");
+
+        document.write("</table>");
+
+
+
+
+
+    </script>
+</body>
+</html>

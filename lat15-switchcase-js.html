@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembelian Barang - Switch Case</title>
+</head>
+<body>
+    <script>
+        //ada pelanggan membeli barang elektronik
+        let pembeli = "Ahmad Faiz"; //nama pembeli
+        let barang = "Mobil"; //barang yang dibeli, bisa diubah sesuai kebutuhan (Mobil, Motor, Laptop) 
+        let harga_satuan = 0;  //deklarasi variabel harga satuan
+
+        switch (barang){ //switch case untuk menentukan harga satuan berdasarkan jenis barang
+            case "Mobil": //jika barang yang dibeli adalah Mobil
+                harga_satuan = 2000000;
+                break; // break untuk menghentikan pengecekan setelah menemukan kasus yang sesuai
+            case "Motor": //jika barang yang dibeli adalah Motor
+                harga_satuan = 1500000;
+                break;
+            case "Laptop": //jika barang yang dibeli adalah Laptop
+                harga_satuan = 1000000;
+                break; 
+            case "TV": //jika barang yang dibeli adalah TV
+                harga_satuan = 500000;
+                break;
+            default: //jika barang yang dibeli tidak sesuai dengan pilihan yang tersedia
+                harga_satuan = 0;
+        }
+
+        //deklarasi variabel proses perhitungan
+        let jumlah_beli = 5;   //jumlah barang yang dibeli, bisa diubah sesuai kebutuhan
+        let bruto = harga_satuan * jumlah_beli; // total harga sebelum pajak dan diskon
+        let ppn = bruto * 0.11; //pajak 11% dari bruto
+
+        //membuat minimal diskon dari pembelian produk diatas
+        let diskon = 0; //deklarasi variabel diskon
+        if (barang== "TV") diskon = 0.05 * bruto; //diskon 5% untuk TV
+        else if (barang == "Laptop") diskon = 0.1 * bruto; //diskon 10% untuk Laptop
+        else diskon = 0.15 * bruto; //diskon 15% untuk produk selain TV dan Laptop
+        let hasil_diskon = bruto - diskon; //total bayar setelah diskon
+
+        //cetak hasil perhitungan
+        document.write("<h2>Struk Pembelian</h2>"); //  judul struk pembelian
+        document.write( //menampilkan detail pembelian
+            "Nama Pembeli: " + pembeli +
+            "<br>Barang yang dibeli: " + barang +
+            "<br>Harga Satuan: " + harga_satuan +
+            "<br>Jumlah Beli: " + jumlah_beli +
+            "<br>Bruto: " + bruto +
+            "<br>PPN: " + ppn +
+            "<br>Diskon: " + diskon +
+            "<br>Total Bayar: " + hasil_diskon
+        );
+
+    </script>
+</body>
+</html>

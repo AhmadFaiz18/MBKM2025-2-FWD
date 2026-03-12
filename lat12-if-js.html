@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IF Multiple Kondisi</title>
+</head>
+<body>
+    <script>
+        let siswa = "Ahmad Faiz";
+        let nilai = 80 ;
+        let grade = "";
+        let keterangan = "";
+        let predikat = "";
+
+        //ternary
+        keterangan = (nilai>=70? "Lulus" : "Gagal");
+
+        //if multi kondisi &&
+        if (nilai > 85 && nilai <=100) grade = "A";
+        else if (nilai > 75 && nilai <=85) grade = "B";
+        else if (nilai >= 60 && nilai <=75) grade = "C";
+        else if (nilai >= 30 && nilai <60) grade = "D";
+        else if (nilai > 0 && nilai <30) grade = "E";
+        else grade = "";
+
+        switch(grade){
+            case "A" :
+                predikat = "Sangat Baik";
+                break;
+            case "B" :
+                predikat = "Baik";
+                break;
+            case "C" :
+                predikat = "Cukup";
+                break;
+            case "D" :
+                predikat = "Kurang";
+                break;
+            case "E" :
+                predikat = "Sangat Kurang";
+                break;
+            default :
+                predikat = "";
+        }
+
+        document.write(
+            "Nama Mahasiswa: " + siswa +
+            "<br>Nilai: " + nilai +
+            "<br>Grade: " + grade +
+            "<br>Keterangan: " + keterangan +
+            "<br>Predikat: " + predikat
+        );
+    </script>
+</body>
+</html>
