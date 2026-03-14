@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!--Mengubah atribut elemen-->
+    <img id="gambar" src="image1.jpg" alt="Gambar 1" width="300"/>
+    <button onclick="ubahGambar()">Ubah Gambar</button>
+    <script>
+      function ubahGambar() {
+        document.getElementById("gambar").setAttribute("src", "image2.jpg");
+        document.getElementById("gambar").setAttribute("alt", "image2");
+      }
+    </script>
+  </body>
+</html>

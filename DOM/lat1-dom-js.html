@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mengubah teks elemen</title>
+</head>
+<body>
+    <!--merubah teks element-->
+    <h1 id="judul">Selamat Datang</h1>
+    <button onclick="ubahTeks()">Ubah Teks</button>
+    <script>
+        function ubahTeks(){
+            document.getElementById("judul").innerText = "Teks telah diubah!"
+        }
+    </script>
+
+    <!--Merubah Gaya css element-->
+    <p id="paragraf">Ini adalah Paragraf.</p>
+    <button onclick="ubahGaya()">Ubah Warna</button>
+    <script>
+        function ubahGaya(){
+            document.getElementById("paragraf").style.color = "blue";
+            document.getElementById("paragraf").style.fontSize = "60px";
+            document.getElementById("paragraf").style.textAlign="center";
+        }
+    </script>
+
+    <!--menambah dan menghapus pesan-->
+    <div id="container">
+        <p id="paragraf">Ini adalah paragraf.</p>
+    </div>
+
+    <button onclick="tambahElement()">Tambah paragraf</button>
+    <button onclick="hapusElement()">Hapus Element</button>
+    <script>
+        function tambahElement(){
+            let paragrafBaru = document.createElement("p");
+            paragrafBaru.innerText = "Paragraf baru ditambahkan.";
+            document.getElementById("container").appendChild(paragrafBaru);
+        }
+
+        function hapusElement(){
+            let container =document.getElementById("container");
+            let paragraf = document.getElementById("paragraf");
+
+            if (container.contains(paragraf)){
+                container.removeChild(paragraf); }else{
+                    alert("Paragraf tidak ditemukan atau sudah dihapus.");
+                }
+            } 
+    </script>
+    <br>
+
+        
+    </body>
+</html>
+
+
+
