@@ -7,18 +7,20 @@
     <title>Selamat Datang</title>
 </head>
 <body>
-    <h1>Hello Word</h1>
+    <h1>Book</h1>
     <p>Selamat Datang di toko Booksales!</p>
 
-    @foreach ($books as $item)
+    @foreach ($books as $book)
      <ul>
-        <li>{{ $item['title'] }}</li>
-        <li>{{ $item['description'] }}</li>
-        <li>${{ $item['price'] }}</li>
-        <li>Stock: {{ $item['stock'] }}</li>
+        <li>Judul: {{ $book['title'] }}</li>
+        <li>Description: {{ $book['description'] }}</li>
+        <li>Price: {{ $book['price'] }}</li>
+        <li>Stock: {{ $book['stock'] }}</li>
+        <li>Cover Foto: {{ $book['cover_foto'] }}</li>
      </ul>
+     <hr>
     @endforeach
 
-    
+
 </body>
 </html>
