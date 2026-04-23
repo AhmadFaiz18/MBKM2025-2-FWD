@@ -8,5 +8,6 @@ use function Laravel\Prompts\title;
 
 class Book extends Model
 {
-   protected $table = 'books';
+   protected $fillable = ['title', 'description', 'price', 'stock', 'cover_foto', 'genre_id', 'author_id'];
+
 }
