@@ -56,4 +56,89 @@ class GenreController extends Controller
             'data' => $genre
         ],201);
     }
+
+    //show by id
+    public function show(string $id)
+    {
+        $genre = Genre::find($id);
+
+        if (!$genre) {
+            return response()->json([
+                'success' => false,
+                'message' => 'Resource not found'
+            ], 404);
+        }
+
+        return response()->json([
+            'success' => true,
+            'message' => 'Get resource by id',
+            'data' => $genre
+        ], 200);
+    }
+
+    //update
+    public function update(string $id, Request $request){
+        //1.Mencari data
+        $genre = Genre::find($id);
+
+        if (!$genre){
+            return response()->json([
+                'success' => false,
+                'message' => "Resource data not found!"
+            ],404);
+    }
+
+    //2.Validasi data
+        $validator = Validator::make($request->all(),[
+            'name' => 'required|string|max:50',
+            'description' => 'required|string'
+        ]);
+
+        if($validator->fails()){
+            return response()->json([
+                'success' => false,
+                'message' => $validator->errors()
+            ],422);
+        };
+
+    //3.Siapkan data yg ingin di update
+    $data = [
+        'name' => $request->name,
+        'description' => $request->description
+     ];
+
+    //5.Update data baru kedatabase
+    $genre->update($data);
+
+    //6.Response
+    return response()->json([
+        'success' => true,
+        'message' => "Resource is successfully updated",
+        'data' => $genre
+    ],200);
+
+    }
+
+    //delete
+    public function destroy(string $id){
+        //1.Mencari data
+        $genre = Genre::find($id);
+
+        if (!$genre){
+            return response()->json([
+                'success' => false,
+                'message' => "Resource data not found!"
+            ],404);
+        }
+
+        $genre->delete();
+
+        return response()->json([
+            'success' => true,
+            'message' => "Resource is successfully deleted"
+        ],200);
+
+    }
+
+    
 }
